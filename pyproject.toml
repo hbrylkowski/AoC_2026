@@ -1,0 +1,17 @@
+[project]
+name = "aoc-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hubert Bryłkowski", email = "hubert@brylkowski.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+    "ty>=0.0.115",
+]
+
